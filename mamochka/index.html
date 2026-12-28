@@ -1,0 +1,528 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>Мамочка, когда ты была маленькой</title><style>
+:root{color-scheme:dark;--gold:#e9ba70;--ink:#281e26;--paper:#f6ead8}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 20%,#2d2046,#100d1c 65%);color:#fff7e6;font-family:Georgia,'Times New Roman',serif;min-height:100svh}button,select{font:inherit;color:inherit}button{cursor:pointer}header{width:min(980px,100%);margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;font-family:Arial,sans-serif;font-size:13px;color:#e5cda9}header strong{letter-spacing:.08em;text-transform:uppercase;font-size:11px}select,button{padding:10px 12px;border:1px solid #b78b54aa;background:#211830;border-radius:8px;min-height:44px}.reader{max-width:980px;margin:0 auto;padding:0 12px 16px}.page{position:relative;min-height: min(72svh,690px);border:1px solid #aa855caa;border-radius:12px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#fff5e3,#ead2af);box-shadow:0 18px 40px #0008;color:var(--ink);display:flex;align-items:center;justify-content:center;animation:open .35s ease-out}.page::after{content:'';position:absolute;inset:10px;border:1px solid #a477453f;border-radius:7px;pointer-events:none}.page.cover{padding:0;background:#130b22;min-height:0}.page.cover img{display:block;width:auto;max-width:100%;height:min(75svh,710px);object-fit:contain}.page.art{background:#1b1020;color:#ffefda;flex-direction:column;justify-content:flex-start;padding:clamp(14px,2.4vw,25px);text-align:center;min-height:0}.page.art img{display:block;width:100%;max-height:min(53svh,560px);object-fit:contain;border-radius:7px;box-shadow:0 0 25px #ad72ff22}.page.art .chapter{color:var(--gold);margin:14px 0 5px}.page.art h1{font-size:clamp(22px,3vw,34px);margin:4px 0 11px}.page.art p{margin:6px auto 0;max-width:750px;font-size:clamp(16px,2.6vw,20px);line-height:1.55}.textinner{max-width:740px;width:100%;padding:clamp(40px,7vw,72px);position:relative}.chapter{color:#8e5e36;font:600 12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.19em}.textinner h1{font-size:clamp(28px,4.7vw,48px);font-weight:normal;line-height:1.08;margin:14px 0 22px}.textinner p{font-size:clamp(18px,2.7vw,23px);line-height:1.65;margin:0 0 14px;white-space:pre-line}.textinner p:last-child{margin-bottom:0}.flourish{margin-bottom:12px;font-size:25px;color:#af7849}.dedication{text-align:center}.end{background:radial-gradient(ellipse at 50% 30%,#4c315d,#120d24);color:#f6e5c8;text-align:center}.end .textinner h1{color:#ffd68f}.end .flourish{color:#ffd68f}.magic{display:inline-block;font-size:32px;margin-top:18px;border:1px solid #e6b974;background:#6c4a24aa;color:#ffe4a2}.wish{display:none;margin-top:12px!important;font-style:italic}.end.revealed .wish{display:block}.toolbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:12px auto 0;font:14px Arial,sans-serif}.toolbar button:first-child{justify-self:start}.toolbar button:last-child{justify-self:end}.toolbar button:disabled{opacity:.35;cursor:default}.next{background:#a96b36;color:#fff4dc;border-color:#dfa963}.progress{font-variant-numeric:tabular-nums;white-space:nowrap;color:#f8dfb2}.progressbar{height:3px;border-radius:5px;background:#ffffff20;margin-top:10px;overflow:hidden}.progressbar div{height:100%;width:0%;background:#dfac6b;transition:width .2s}.hint{text-align:center;color:#c5b7c8;font:12px Arial,sans-serif;margin:9px 0 0}@keyframes open{from{opacity:.45;transform:translateX(7px)}to{opacity:1;transform:none}}@media(max-width:600px){header{padding:9px 12px}header strong{max-width:115px;line-height:1.5}select{max-width:190px;font-size:12px;padding:7px}.reader{padding:0 10px 12px}.page{min-height:0}.textinner{padding:36px 22px}.textinner p{font-size:18px;line-height:1.6}.textinner h1{font-size:32px}.page.art{padding:17px 12px}.page.art img{max-height:55svh}.page.cover img{height:auto;max-height:75svh;max-width:100%;width:auto}.toolbar button{font-size:13px;padding:10px}.toolbar{gap:4px}.hint{font-size:11px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media print{body{background:white;color:black}header,.toolbar,.hint,.progressbar{display:none!important}.reader{max-width:none;padding:0}.page{break-after:page;box-shadow:none;border:0}} 
+header{flex-wrap:wrap}header strong{flex:1;min-width:105px}#sound{min-height:44px;background:#563b58;color:#fff4dc;border-color:#d5a257;font:600 13px Arial,sans-serif;white-space:nowrap}#sound[aria-pressed=true]{background:#775030}#sound:focus-visible{outline:2px solid #fbd08d;outline-offset:3px}@media(max-width:600px){header strong{max-width:none;flex-basis:100%}header{justify-content:space-between;gap:6px}#sound{font-size:12px;padding:8px;min-height:44px}#jump{max-width:52%;min-height:44px}}
+header,.reader{max-width:1280px}
+header{gap:8px}#layout{height:44px;background:#30243c;color:#fce7bc;border-color:#bc8e52;font:600 13px Arial,sans-serif;white-space:nowrap}
+.book{position:relative;display:grid;grid-template-columns:1fr;gap:0;perspective:1600px;isolation:isolate;min-width:0;margin:auto;max-width:980px}
+.book.is-spread{grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1280px;background:#241727;border-radius:10px;box-shadow:0 18px 45px #0009}
+.book .page{animation:none;min-width:0;max-width:100%;margin:0;align-items:center;justify-content:center;box-shadow:0 14px 35px #0006}
+.book.is-spread .page{align-self:stretch;height:clamp(340px,75svh,690px);min-height:0;min-width:0;overflow:auto;box-shadow:none;border-radius:0}
+.book.is-spread .page:first-child{border-radius:8px 0 0 8px;border-right:0;background-image:linear-gradient(to left,#643b2722,transparent 11%),radial-gradient(ellipse at 50% 30%,#fff5e3,#ead2af)}
+.book.is-spread .page:last-child{border-radius:0 8px 8px 0;background-image:linear-gradient(to right,#643b2722,transparent 11%),radial-gradient(ellipse at 50% 30%,#fff5e3,#ead2af)}
+.book.is-spread .page.art{background:radial-gradient(ellipse at center,#35243f,#180e23);justify-content:flex-start;padding:clamp(12px,2vw,24px)}
+.book.is-spread .page.art img{width:100%;height:auto;max-height:47svh;object-fit:contain;flex-shrink:0}
+.book.is-spread .page.art h1{font-size:clamp(19px,2.4vw,32px);line-height:1.15;flex-shrink:0}
+.book.is-spread .page.art p{font-size:clamp(15px,1.7vw,20px)}
+.book.is-spread .textinner{padding:clamp(22px,3.8vw,52px);margin:auto}
+.book.is-spread .textinner h1{font-size:clamp(24px,3vw,42px);margin:14px 0 18px}
+.book.is-spread .textinner p{font-size:clamp(17px,1.7vw,21px);line-height:1.47;margin:0 0 12px}
+.book.is-spread::after{content:'';position:absolute;left:50%;top:0;bottom:0;transform:translateX(-50%);width:18px;background:linear-gradient(90deg,transparent,#21112448 42%,#0d07106b 49%,#fff1c32c 52%,transparent);pointer-events:none;z-index:3}
+.book .sheet-flip{position:absolute!important;top:0;bottom:0;height:100%;width:50%;right:0;z-index:9;transform-origin:left center;pointer-events:none!important;box-shadow:-10px 0 28px #0006;animation:flip-forward .58s cubic-bezier(.36,.11,.44,.98) forwards;backface-visibility:hidden;overflow:hidden!important}
+.book .sheet-flip.back{left:0;right:auto;transform-origin:right center;animation:flip-back .58s cubic-bezier(.36,.11,.44,.98) forwards}
+.book .sheet-flip.single{width:100%;opacity:.92;transform-origin:left center;animation:single-flip .46s ease forwards}
+@keyframes flip-forward{0%{transform:rotateY(0)}100%{transform:rotateY(-168deg);opacity:0}}
+@keyframes flip-back{0%{transform:rotateY(0)}100%{transform:rotateY(168deg);opacity:0}}
+@keyframes single-flip{0%{transform:rotateY(0)}100%{transform:rotateY(-37deg) translateX(-6%);opacity:0}}
+@media(max-width:600px){#layout{display:none}header strong{flex-basis:100%}#jump{max-width:52%}.book .page.cover img{width:auto;height:auto}}
+@media(orientation:landscape) and (max-height:500px){header{padding:5px 10px;gap:6px}header strong{font-size:10px;min-width:65px}header select,#sound,#layout{min-height:36px;height:36px;padding:5px 8px;font-size:12px}.reader{padding-bottom:8px}.book.is-spread .page{height:calc(100svh - 106px);min-height:215px}.book.is-spread .textinner{padding:18px 22px}.book.is-spread .textinner h1{font-size:24px;margin:6px 0 8px}.book.is-spread .textinner p{font-size:17px;line-height:1.34;margin:0 0 10px}.book.is-spread .page.art{padding:8px 12px}.book.is-spread .page.art .chapter{margin:2px 0 1px;font-size:10px}.book.is-spread .page.art h1{font-size:18px;margin:3px 0 7px}.book.is-spread .page.art img{max-height:43svh}.book.is-spread .page.art p{font-size:15px;line-height:1.35}.book .page.cover img{max-height:calc(100svh - 104px);height:auto}.toolbar{margin-top:5px}.toolbar button{min-height:36px;padding:6px 12px}.hint{display:none}.progressbar{margin-top:5px}}
+@media(prefers-reduced-motion:reduce){.book .sheet-flip{display:none!important}}
+
+:root{--gold:#e5b675;--ink:#482d23;--paper:#f0dfc2}
+body{background:radial-gradient(ellipse at 50% 20%,#3f2b26,#211914 72%);color:#fff3dc}
+header{color:#eac99b}
+header strong{letter-spacing:.13em}
+select,button{background:#38251e;border-color:#9f7649}
+#sound,#layout{background:#472e23;color:#ffefcf;border-color:#b88c57}
+#sound[aria-pressed=true]{background:#5b3e29}
+.next{background:#8c4429;border-color:#d19a61}
+.page{background:radial-gradient(ellipse at 50% 30%,#fff3d8,#dcc0a0);color:#442c21}
+.page.art,.book.is-spread .page.art{background:radial-gradient(ellipse at center,#543b2b,#2a1c17);color:#ffebcf}
+.book.is-spread .page:first-child{background-image:linear-gradient(to left,#643b2722,transparent 11%),radial-gradient(ellipse at 50% 30%,#fff3d8,#e6cca7)}
+.book.is-spread .page:last-child{background-image:linear-gradient(to right,#643b2722,transparent 11%),radial-gradient(ellipse at 50% 30%,#fff3d8,#e6cca7)}
+.book.is-spread .page.art{background-image:radial-gradient(ellipse at center,#543b2b,#2a1c17)}
+.book.is-spread .page.photo,.page.photo{background-image:radial-gradient(ellipse at 50% 30%,#fff7e2,#e4c49c);flex-direction:column;text-align:center;padding:clamp(16px,2.4vw,25px);justify-content:flex-start;gap:7px;min-height:0}
+.page.photo h1{font-size:clamp(26px,3vw,40px);font-weight:normal;margin:5px 0 10px}
+.page.photo img{width:100%;height:auto;max-height:53svh;object-fit:contain;display:block;padding:7px;background:#fff9e8;border:1px solid #b69a76;box-shadow:0 3px 12px #825f5244;border-radius:3px}
+.page.photo p{font-size:clamp(16px,1.8vw,20px);line-height:1.55;margin:5px 0}
+.end{background:radial-gradient(ellipse at 50% 30%,#693d27,#2c1d16);color:#fff1d2}
+.end .textinner h1{color:#ffd698}
+.end .magic{background:#775230;color:#ffedc5}
+@media(orientation:landscape) and (max-height:500px){.book.is-spread .page.photo{padding:9px 13px}.page.photo img{max-height:39svh}.page.photo h1{font-size:20px;margin:2px 0 5px}.page.photo p{font-size:15px;line-height:1.3}}
+
+.retro-topper{width:100%;height:auto;max-height:88px;margin:0 auto 9px;overflow:hidden;text-align:center;pointer-events:none}
+.retro-garland{display:block;width:100%;height:auto;max-height:86px;filter:drop-shadow(0 3px 4px #0005)}
+.retro-garland .bulb{animation:old-bulb 3.8s ease-in-out infinite;animation-delay:var(--delay,0s)}
+@keyframes old-bulb{0%,100%{opacity:.79}50%{opacity:1;filter:drop-shadow(0 0 3px #ffd69a99)}}
+.page:not(.cover)::after{border:3px double #a17b48aa;inset:10px;border-radius:4px;}
+.page.text::before,.page.dedication::before,.page.end::before{content:'';position:absolute;inset:8px;pointer-events:none;background-image:none;background-repeat:no-repeat;background-position:top left;background-size:104px auto;opacity:.92}
+.page.text::after,.page.dedication::after,.page.end::after{border:3px double #a17b4890;background-image:none;background-repeat:no-repeat;background-position:bottom right;background-size:90px auto;transform:rotate(0deg);pointer-events:none}
+.page .chapter{letter-spacing:.15em}
+.page.text .chapter::after,.page.dedication .chapter::after{content:'  ·  ✧';color:#b88c4b}
+.page.text .textinner,.page.dedication .textinner,.page.end .textinner{z-index:1}
+.page.end .textinner h1{font-weight:normal;text-shadow:0 1px 5px #27100680}
+.page.photo img{outline:2px solid #ac855e;outline-offset:3px}
+.book.is-spread .page.text::before,.book.is-spread .page.dedication::before,.book.is-spread .page.end::before{background-size:74px auto;opacity:.76}
+.book.is-spread .page.text::after,.book.is-spread .page.dedication::after,.book.is-spread .page.end::after{background-size:64px auto;opacity:.76}
+@media(max-width:600px){.retro-topper{max-height:55px;margin-bottom:6px}.retro-garland{height:55px;width:100%;object-fit:contain}.page.text::before,.page.dedication::before,.page.end::before{background-size:62px auto;opacity:.72}.page.text::after,.page.dedication::after,.page.end::after{background-size:56px auto;border-width:2px;inset:7px}.page:not(.cover)::after{inset:7px;border-width:2px}.page.text .textinner,.page.dedication .textinner,.page.end .textinner{padding-top:45px;padding-bottom:45px}}
+@media(orientation:landscape) and (max-height:500px){.retro-topper{max-height:30px;margin-bottom:4px}.retro-garland{max-height:30px}.book.is-spread .page{height:calc(100svh - 140px);min-height:180px}.book.is-spread .page.text::before,.book.is-spread .page.dedication::before,.book.is-spread .page.end::before{background-size:48px auto;opacity:.6}.book.is-spread .page.text::after,.book.is-spread .page.dedication::after,.book.is-spread .page.end::after{background-size:42px auto;opacity:.6}}
+@media(prefers-reduced-motion:reduce){.retro-garland .bulb{animation:none!important}}
+.retro-topper.retro-real{background-image:none;background-position:center;background-repeat:repeat-x;background-size:auto 100%;height:clamp(72px,11vw,135px);max-height:none;overflow:hidden;margin:0 auto 9px;filter:drop-shadow(0 3px 4px #0006);animation:retro-lamps 5s ease-in-out infinite}@keyframes retro-lamps{0%,100%{filter:drop-shadow(0 3px 4px #0006) brightness(.98)}50%{filter:drop-shadow(0 3px 4px #0006) brightness(1.09)}}@media(max-width:600px){.retro-topper.retro-real{height:61px;margin-bottom:6px}}@media(orientation:landscape) and (max-height:500px){.retro-topper.retro-real{height:31px;margin-bottom:4px}}@media(prefers-reduced-motion:reduce){.retro-topper.retro-real{animation:none}}.page.photo .winter-photo-festive{position:relative;width:min(100%,calc(53svh * .7647));max-width:500px;flex-shrink:0;aspect-ratio:715/935;border:7px solid #fff9eb;outline:2px solid #ac855e;outline-offset:3px;border-radius:4px;box-shadow:0 3px 12px #825f5244;overflow:hidden}.page.photo .winter-photo-festive img{width:100%;height:100%;max-height:none;object-fit:fill;display:block;padding:0;border:none;outline:none;border-radius:0;box-shadow:none;background:none;filter:none!important}.winter-background-only{position:absolute;inset:0 0 auto;height:36%;background-image:none;background-size:100% auto;background-position:top center;background-repeat:no-repeat;mask-image:linear-gradient(to bottom,#000 0%,#000 73%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 73%,transparent 100%);pointer-events:none}.book.is-spread .page.photo .winter-photo-festive{width:min(100%,calc(49svh * .7647))}@media(orientation:landscape) and (max-height:500px){.book.is-spread .page.photo .winter-photo-festive{width:min(100%,calc(39svh * .7647));border-width:3px}}
+/* Photographic ornaments, outside the reading area. */
+.page.text::before,.page.dedication::before,.page.end::before{background-image:none;background-size:140px auto;background-position:top left;opacity:.97}
+.page.text::after,.page.dedication::after,.page.end::after{border:3px double #a17b4880;background-image:none;background-size:120px auto;background-position:bottom right;opacity:.98}
+.page.text .textinner,.page.dedication .textinner,.page.end .textinner{padding-top:70px;padding-bottom:86px}
+.book.is-spread .page.text::before,.book.is-spread .page.dedication::before,.book.is-spread .page.end::before{background-size:91px auto;opacity:.96}
+.book.is-spread .page.text::after,.book.is-spread .page.dedication::after,.book.is-spread .page.end::after{background-size:83px auto;opacity:.97}
+.book.is-spread .page.text .textinner,.book.is-spread .page.dedication .textinner,.book.is-spread .page.end .textinner{padding-top:53px;padding-bottom:72px}
+@media(min-width:1000px){.book:not(.is-spread) .page.text::before,.book:not(.is-spread) .page.dedication::before,.book:not(.is-spread) .page.end::before{background-size:180px auto}.book:not(.is-spread) .page.text::after,.book:not(.is-spread) .page.dedication::after,.book:not(.is-spread) .page.end::after{background-size:145px auto}}
+@media(max-width:600px){.page.text::before,.page.dedication::before,.page.end::before{background-size:76px auto}.page.text::after,.page.dedication::after,.page.end::after{background-size:68px auto}.page.text .textinner,.page.dedication .textinner,.page.end .textinner{padding-top:50px;padding-bottom:66px}}
+@media(orientation:landscape) and (max-height:500px){.book.is-spread .page.text::before,.book.is-spread .page.dedication::before,.book.is-spread .page.end::before{background-size:53px auto;opacity:.86}.book.is-spread .page.text::after,.book.is-spread .page.dedication::after,.book.is-spread .page.end::after{background-size:51px auto;opacity:.9}.book.is-spread .page.text .textinner,.book.is-spread .page.dedication .textinner,.book.is-spread .page.end .textinner{padding-top:31px;padding-bottom:45px}}
+
+/* Compact touch-first reader; desktop remains unchanged. */
+@media(max-width:760px),(orientation:landscape) and (max-height:520px){
+ html{overflow-x:hidden;-webkit-text-size-adjust:100%}
+ body{min-width:0;margin:0;min-height:100svh;min-height:100dvh;overflow-x:hidden}
+ header{gap:7px;flex-wrap:nowrap;max-width:none;padding:7px max(9px,env(safe-area-inset-left)) 6px max(9px,env(safe-area-inset-right));align-items:center}
+ header strong{display:none}
+ header #jump{flex:1 1 0;min-width:0;max-width:none;width:0;min-height:44px;font:14px Arial,sans-serif;text-overflow:ellipsis;padding:8px 7px}
+ #sound,#layout{flex:0 0 auto;min-height:44px;font:600 13px Arial,sans-serif;white-space:nowrap;padding:8px 9px}
+ .reader{width:100%;max-width:none;padding:0 max(7px,env(safe-area-inset-right)) calc(87px + env(safe-area-inset-bottom)) max(7px,env(safe-area-inset-left));margin:0 auto}
+ .retro-topper.retro-real{height:clamp(36px,10vw,50px);margin-bottom:5px}
+ .toolbar{position:fixed;left:0;right:0;bottom:0;z-index:40;width:100%;max-width:none;margin:0;padding:9px max(12px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));background:linear-gradient(180deg,#30221cef,#241a17);border-top:1px solid #a87a4d80;box-shadow:0 -8px 20px #0005;grid-template-columns:1fr auto 1fr;gap:7px}
+ .toolbar button{min-height:48px;min-width:82px;padding:11px 15px;font:600 15px Arial,sans-serif;border-radius:10px;justify-self:stretch!important;white-space:nowrap}
+ .toolbar .progress{font-size:13px;font-weight:600;min-width:60px;text-align:center}
+ .progressbar{position:fixed;bottom:calc(65px + env(safe-area-inset-bottom));left:0;right:0;margin:0;height:3px;z-index:41;border-radius:0}
+ .hint{display:none!important}
+ .book{max-width:none;width:100%;touch-action:pan-y}
+ .book .page{min-height:0;border-radius:8px;align-items:center;justify-content:center;box-shadow:0 5px 16px #0006}
+ .book:not(.is-spread) .page.text,.book:not(.is-spread) .page.dedication,.book:not(.is-spread) .page.end{min-height:max(420px,calc(100dvh - 168px - env(safe-area-inset-bottom)))}
+ .book:not(.is-spread) .page.cover img{width:auto;max-width:100%;height:auto;max-height:calc(100dvh - 155px - env(safe-area-inset-bottom));object-fit:contain}
+ .book:not(.is-spread) .textinner{max-width:none;width:100%;padding:64px 21px 88px}
+ .book:not(.is-spread) .textinner h1{font-size:clamp(25px,7vw,34px);line-height:1.13;margin:10px 0 15px;overflow-wrap:break-word}
+ .book:not(.is-spread) .textinner p{font-size:clamp(18px,4.7vw,20px);line-height:1.55;margin-bottom:12px;overflow-wrap:break-word}
+ .page .chapter{font-size:11px;letter-spacing:.11em}
+ .book .page.text::before,.book .page.dedication::before,.book .page.end::before{background-size:70px auto}
+ .book .page.text::after,.book .page.dedication::after,.book .page.end::after{background-size:64px auto}
+ .book .page.art,.book .page.photo{padding:14px 12px 17px;gap:6px;max-width:100%}
+ .book .page.art h1,.book .page.photo h1{font-size:clamp(23px,6vw,30px);margin:7px 0 10px;line-height:1.16}
+ .book .page.art img{width:100%;max-width:100%;max-height:49dvh;height:auto;object-fit:contain}
+ .book .page.art p,.book .page.photo p{font-size:17px;line-height:1.45;margin:7px 4px}
+ .book:not(.is-spread) .page.photo img{height:auto;max-height:52dvh;width:100%;object-fit:contain}
+ .book:not(.is-spread) .page.photo .winter-photo-festive{width:min(100%,calc(54dvh * .7647));height:auto;aspect-ratio:715/935;max-width:390px}
+ .page.photo .winter-photo-festive img{height:100%!important;max-height:none!important;width:100%!important;object-fit:fill!important}
+}
+@media(orientation:portrait) and (max-width:760px){
+ #layout{display:none!important}
+ .book.is-spread{grid-template-columns:1fr}
+}
+@media(orientation:landscape) and (max-height:520px){
+ header{padding:4px 9px;gap:5px}
+ header #jump,#sound,#layout{min-height:38px;height:38px;padding:6px 9px;font-size:12px}
+ .retro-topper.retro-real{height:27px;margin-bottom:4px}
+ .reader{padding-bottom:calc(63px + env(safe-area-inset-bottom))}
+ .toolbar{padding-top:5px;padding-bottom:calc(5px + env(safe-area-inset-bottom));max-width:none}
+ .toolbar button{min-height:44px;padding:7px 12px;font-size:14px}
+ .progressbar{bottom:calc(54px + env(safe-area-inset-bottom))}
+ .book.is-spread .page{height:calc(100dvh - 135px - env(safe-area-inset-bottom));min-height:170px;max-height:none;overflow:auto;overscroll-behavior:contain}
+ .book.is-spread .textinner{margin:auto;padding:25px 20px 51px}
+ .book.is-spread .textinner h1{font-size:clamp(21px,3vw,27px);line-height:1.12;margin:7px 0 10px}
+ .book.is-spread .textinner p{font-size:17px;line-height:1.38;margin-bottom:9px}
+ .book.is-spread .page.text::before,.book.is-spread .page.dedication::before{background-size:45px auto}
+ .book.is-spread .page.text::after,.book.is-spread .page.dedication::after{background-size:44px auto}
+ .book.is-spread .page.art,.book.is-spread .page.photo{padding:8px 9px 13px;gap:4px;justify-content:flex-start}
+ .book.is-spread .page.art h1,.book.is-spread .page.photo h1{font-size:19px;margin:3px 0 6px}
+ .book.is-spread .page.art img,.book.is-spread .page.photo img{max-height:42dvh;max-width:100%;object-fit:contain}
+ .book.is-spread .page.art p,.book.is-spread .page.photo p{font-size:15px;line-height:1.35}
+ .book.is-spread .page.photo .winter-photo-festive{width:min(100%,calc(39dvh * .7647));border-width:3px}
+ .book:not(.is-spread) .page.cover img{max-height:calc(100dvh - 122px - env(safe-area-inset-bottom))}
+ .book:not(.is-spread) .page.text,.book:not(.is-spread) .page.dedication,.book:not(.is-spread) .page.end{min-height:0}
+ .book:not(.is-spread) .textinner{max-width:740px;padding:33px 28px 51px}
+}
+
+.cover-art{display:flex;flex-direction:column;align-items:stretch;max-width:100%;margin:auto}
+.cover-art .edition-mark{min-height:36px;text-align:center;padding:5px 12px 7px;background:linear-gradient(100deg,#75422b,#6b3328,#75422b);color:#eecf99;border-top:1px solid #a87b4d;font:600 23px Georgia,'Times New Roman',serif;letter-spacing:.14em;text-shadow:0 1px 2px #35110c;line-height:1.05}
+.cover-art .edition-mark::before,.cover-art .edition-mark::after{content:'·';margin:0 12px;color:#d4b37b}
+.book:not(.is-spread) .page.cover img{max-height:min(70svh,670px)}
+@media(max-width:760px),(orientation:landscape) and (max-height:520px){
+ .book:not(.is-spread) .page.cover img{max-height:calc(100dvh - 190px - env(safe-area-inset-bottom))}
+ .book:not(.is-spread) .textinner{padding-inline:clamp(30px,8.5vw,43px)}
+ .book:not(.is-spread) .page.art,.book:not(.is-spread) .page.photo{padding-inline:22px}
+ .book:not(.is-spread) .page.art p,.book:not(.is-spread) .page.photo p{padding-inline:7px}
+}
+@media(orientation:landscape) and (max-height:520px){
+ .book:not(.is-spread) .page.cover img{max-height:calc(100dvh - 158px - env(safe-area-inset-bottom))}
+ .book.is-spread .textinner{padding-inline:clamp(26px,3.8vw,40px)}
+}
+
+/* Integrated chapter page: full-leaf atmosphere, full-width original artwork. */
+.book .page.art{isolation:isolate;position:relative;overflow:hidden;background:#2d1f1b}
+.book .page.art::before{content:'';position:absolute;inset:-22px;z-index:-1;background-image:linear-gradient(180deg,rgba(33,22,18,.77),rgba(36,23,17,.36) 45%,rgba(33,19,15,.81)),var(--illustration);background-size:cover;background-position:center;filter:blur(12px);pointer-events:none;opacity:.96}
+.book .page.art>.chapter,.book .page.art>h1,.book .page.art>p,.book .page.art>img{position:relative;z-index:1}
+.book:not(.is-spread) .page.art{min-height:min(74svh,720px);padding:clamp(24px,4vw,36px) 0;justify-content:center;gap:12px}
+.book:not(.is-spread) .page.art img{width:100%;height:auto;max-height:52svh;object-fit:contain;border-radius:0;box-shadow:none;background:transparent}
+.book:not(.is-spread) .page.art h1{margin:8px 26px 10px;text-shadow:0 2px 6px #000b}
+.book:not(.is-spread) .page.art p{margin:12px 30px 0;max-width:720px;color:#fff4dc;text-shadow:0 2px 5px #000b}
+.book.is-spread .page.art{gap:7px;justify-content:center;padding:clamp(10px,2vw,22px) 8px}
+.book.is-spread .page.art img{width:100%;max-height:47svh;border-radius:0;box-shadow:none}
+.book.is-spread .page.art p,.book.is-spread .page.art h1{padding-inline:11px;text-shadow:0 2px 5px #000c}
+@media(max-width:760px) and (orientation:portrait){
+ .book:not(.is-spread) .page.art{min-height:max(440px,calc(100dvh - 166px - env(safe-area-inset-bottom)));padding:22px 0 26px;gap:10px;justify-content:space-evenly}
+ .book:not(.is-spread) .page.art img{max-height:54dvh;width:100%;min-height:0;object-fit:contain;flex-shrink:0}
+ .book:not(.is-spread) .page.art h1{margin:8px 28px 12px;font-size:clamp(25px,6.6vw,34px);line-height:1.15}
+ .book:not(.is-spread) .page.art p{margin:12px 27px 0;padding-inline:0;font-size:18px;line-height:1.5}
+}
+@media(orientation:landscape) and (max-height:520px){.book.is-spread .page.art{justify-content:flex-start;padding:8px 5px 12px;gap:4px}.book.is-spread .page.art img{max-height:43dvh}.book.is-spread .page.art h1{font-size:19px;padding-inline:11px}.book.is-spread .page.art p{padding-inline:11px;font-size:15px}.book:not(.is-spread) .page.art{min-height:0;padding:13px 0}}
+
+body{background:radial-gradient(ellipse at 50% 20%,#2f4638,#1b2820 73%)}
+header select, #sound,#layout{background:#324a3b;border-color:#a98c55} .next{background:#963c31}
+.retro-topper.retro-real{background:none;height:clamp(23px,3vw,34px);display:flex;justify-content:center;align-items:center;margin-bottom:8px;gap:0;filter:none;animation:none;overflow:hidden}
+.paper-link{width:24px;height:12px;border:4px solid var(--c);border-radius:8px;transform:rotate(22deg);margin-left:-5px;flex-shrink:0;box-shadow:0 1px 2px #160d0a60}
+.paper-link:nth-child(even){transform:rotate(-22deg)}
+.page.text::before,.page.dedication::before,.page.end::before{background-image:none!important}
+.page.text::after,.page.dedication::after,.page.end::after{background-image:none!important;border:3px double #b8925c}
+.page.text .textinner,.page.dedication .textinner,.page.end .textinner{padding-top:45px;padding-bottom:50px}
+.page.photo img{width:auto;max-width:100%;height:auto;object-fit:contain;filter:none}
+.page.art{background:radial-gradient(ellipse at 50% 20%,#fff5dc,#e6ceaa)!important;color:#492d22}
+.page.art .chapter{color:#8e5e36}
+.page.art img{max-height:54svh;box-shadow:0 3px 12px #825f5244;border-radius:4px}
+.page.art h1,.page.photo h1{font-weight:normal}
+.book.is-spread .page.art{background:radial-gradient(ellipse at 50% 20%,#fff5dc,#e6ceaa)!important}
+.book .page.cover img{display:block;width:auto;max-width:100%;object-fit:contain;height:auto;max-height:75svh}
+.book .page.cover{background:#292c20}
+.page.end .textinner{background:none}.page.end .textinner h1{color:#ffe3a3}
+@media(max-width:760px){.retro-topper.retro-real{height:23px;margin-bottom:5px}.paper-link{width:19px;height:10px;border-width:3px}.book:not(.is-spread) .textinner{padding:42px 25px 48px}.book:not(.is-spread) .page.cover img{max-height:calc(100dvh - 140px)}}
+@media(orientation:landscape) and (max-height:520px){.retro-topper.retro-real{height:16px;margin-bottom:2px}.paper-link{height:8px;width:16px;border-width:2px}.book.is-spread .page .textinner{padding:20px 24px}.book.is-spread .page.art img{max-height:40svh}.book.is-spread .page.photo img{max-height:40svh}}
+@font-face{font-family:'VintageTitle1963';src:url(assets/3eba97659001d8dfcd11.woff) format('woff');font-weight:700;font-style:normal;font-display:swap;}
+@font-face{font-family:'VintageText1963';src:url(assets/6f0da004fe4d7809e143.woff) format('woff');font-weight:400;font-style:normal;font-display:swap;}
+
+/* Final: vintage printed book typography, compact legible chapter header */
+.book .page{font-family:'VintageText1963',Georgia,serif}
+.book .page :is(h1,h2){font-family:'VintageTitle1963',Georgia,serif!important;font-weight:700!important;letter-spacing:0;text-shadow:none!important;text-wrap:balance}
+.book .page .chapter{font-family:'VintageText1963',Georgia,serif!important;font-size:12px;font-weight:400;letter-spacing:.13em;color:#804420}
+.book .page :is(p,.wish){font-family:'VintageText1963',Georgia,serif!important;font-weight:400}
+.book .page .textinner h1{font-size:clamp(35px,5vw,52px);line-height:1.04}
+.book .page .textinner p{font-size:clamp(17px,2.4vw,21px);line-height:1.67}
+.book .page.art::before{display:none!important;content:none!important}
+.book .page.art{background:radial-gradient(ellipse at 50% 20%,#fff5dc,#e6ceaa)!important;color:#432a1f!important;justify-content:center;gap:10px;overflow:hidden}
+.book .page.art>.chapter{color:#8f3828!important;margin:0 12px 0!important;line-height:1.25}
+.book .page.art>h1{color:#432a1f!important;font-size:clamp(29px,4.6vw,43px)!important;line-height:1.03!important;margin:0 18px 4px!important;padding:0!important;max-width:95%;flex-shrink:0}
+.book .page.art>p{color:#654638!important;text-shadow:none!important;font-size:clamp(16px,1.8vw,19px);line-height:1.45;margin:4px 20px 0!important;padding:0!important}
+.book:not(.is-spread) .page.art{min-height:0!important;padding:22px 19px 25px!important;justify-content:flex-start!important;gap:10px!important}
+.book:not(.is-spread) .page.art>img{width:100%;height:auto;max-height:min(65dvh,650px);object-fit:contain;display:block;border-radius:4px;box-shadow:0 4px 15px #8f6c4a30;flex-shrink:0;margin:0!important}
+.book.is-spread .page.art{justify-content:center!important;gap:9px!important;padding:18px 13px!important}
+.book.is-spread .page.art>h1{font-size:clamp(26px,3vw,39px)!important}
+.book .page.end .textinner h1{color:#ffe0a2!important}
+.book .page.end .chapter{color:#eac18a!important}
+@media(max-width:760px){
+.book:not(.is-spread) .page .textinner h1{font-size:clamp(31px,8vw,39px)}
+.book:not(.is-spread) .page .textinner p{font-size:18px;line-height:1.62}
+.book:not(.is-spread) .page.art{padding:18px 14px 21px!important;gap:9px!important}
+.book:not(.is-spread) .page.art>h1{font-size:clamp(28px,6.8vw,38px)!important}
+.book:not(.is-spread) .page.art>img{max-height:58dvh}
+.book .page.art>p{font-size:16px;line-height:1.5}
+}
+@media(orientation:landscape) and (max-height:520px){
+.book.is-spread .page .textinner h1{font-size:27px;line-height:1.05}
+.book.is-spread .page .textinner p{font-size:16px;line-height:1.45}
+.book.is-spread .page.art{justify-content:flex-start!important;padding:9px 10px!important;gap:5px!important}
+.book.is-spread .page.art>.chapter{font-size:10px}
+.book.is-spread .page.art>h1{font-size:24px!important}
+.book.is-spread .page.art>img{max-height:40dvh}
+.book.is-spread .page.art>p{font-size:14px;line-height:1.35}
+}
+
+/* Warm print-shop details inspired by period schoolbooks; small ornaments decorate
+   text pages without covering words or modifying the existing illustrations. */
+.book .page.text,.book .page.dedication{background:radial-gradient(ellipse at 48% 30%,#fff5dc,#e4cb9f);color:#322720}
+.book .page.text::after,.book .page.dedication::after{border:1px solid #a68a62!important;inset:10px}
+.book .page .textinner{max-width:740px}
+.book .page .spot-art{display:block;width:clamp(128px,38%,255px);height:auto;max-height:clamp(112px,23dvh,230px);object-fit:contain;object-position:center;margin:0 auto 15px;filter:drop-shadow(0 3px 4px #81542425);flex-shrink:0}
+.book .page .page-folio{position:absolute;bottom:15px;right:26px;font-family:'VintageText1963',Georgia,serif;font-size:12px;line-height:1;color:#785b3e;font-variant-numeric:tabular-nums;pointer-events:none;z-index:2}
+.book .page.text .textinner,.book .page.dedication .textinner{padding:clamp(26px,4.5vw,56px) clamp(30px,5vw,60px) 48px!important}
+.book .page.text .textinner h1,.book .page.dedication .textinner h1{margin-top:9px;margin-bottom:16px}
+.book .page.text .textinner p,.book .page.dedication .textinner p{text-align:left}
+.book .page.dedication .textinner p{text-align:center}
+.book.is-spread .page.text .textinner,.book.is-spread .page.dedication .textinner{padding:25px 32px 38px!important}
+.book.is-spread .page .spot-art{width:42%;max-height:18dvh;margin-bottom:10px}
+.book.is-spread .page .page-folio{bottom:13px;right:20px}
+@media (max-width:760px){
+.book:not(.is-spread) .page.text,.book:not(.is-spread) .page.dedication{min-height:max(390px,calc(100dvh - 140px))!important}
+.book:not(.is-spread) .page.text .textinner,.book:not(.is-spread) .page.dedication .textinner{padding:32px 25px 47px!important}
+.book:not(.is-spread) .page .spot-art{width:46%;max-height:19dvh;min-height:84px;margin-bottom:14px}
+.book .page .page-folio{bottom:16px;right:23px}
+}
+@media(orientation:landscape) and (max-height:520px){
+.book.is-spread .page.text .textinner,.book.is-spread .page.dedication .textinner{padding:17px 22px 30px!important}
+.book.is-spread .page .spot-art{width:34%;max-height:20dvh;min-height:0;margin-bottom:6px}
+.book.is-spread .page .page-folio{bottom:9px;right:14px;font-size:10px}
+}
+
+/* Full printed page, not a separate image card. */
+.book .page.art{background:radial-gradient(ellipse at 48% 30%,#fff5dc,#e4cb9f)!important}
+.book .page.art::after{border:1px solid #a68a62!important;inset:10px}
+.book:not(.is-spread) .page.art{min-height:min(76dvh,780px)!important;padding:25px clamp(22px,4vw,48px) 48px!important;justify-content:center!important;gap:14px!important}
+.book .page.art>img{max-width:100%;margin:0 auto!important;width:100%;height:auto;object-fit:contain;box-shadow:none!important;border-radius:1px!important}
+.book .page.art>p{max-width:94%;font-style:normal;text-align:center;padding:0!important;margin:0 auto!important}
+.book .page.art>.chapter{font-size:12px;letter-spacing:.13em}
+.book .page.art>.page-folio{bottom:15px;right:26px}
+.book .page .spot-art{width:clamp(150px,48%,290px);max-height:clamp(125px,25dvh,240px)}
+@media(max-width:760px){
+.book:not(.is-spread) .page.art{min-height:max(430px,calc(100dvh - 140px))!important;padding:22px 24px 44px!important;gap:13px!important}
+.book:not(.is-spread) .page.art>img{max-height:52dvh}
+.book:not(.is-spread) .page .spot-art{width:55%;max-height:22dvh}
+}
+@media(min-width:761px){.book.is-spread .page.art{padding:18px 22px 36px!important}}
+@media(orientation:landscape) and (max-height:520px){.book:not(.is-spread) .page.art{min-height:0!important;padding:12px 18px 29px!important}.book:not(.is-spread) .page.art>img{max-height:58dvh}.book.is-spread .page.art{padding:9px 14px 28px!important;justify-content:flex-start!important;gap:5px!important}.book.is-spread .page.art>img{max-height:40dvh}.book.is-spread .page .spot-art{max-height:17dvh;width:40%}}
+
+/* Compact opening of illustrated chapters: title sits at the top of the printed leaf. */
+.book:not(.is-spread) .page.art{justify-content:flex-start!important;padding-top:clamp(23px,3.8vw,42px)!important;gap:12px!important}
+.book:not(.is-spread) .page.art>.chapter{margin:0!important;line-height:1.15!important}
+.book:not(.is-spread) .page.art>h1{margin-top:0!important;margin-bottom:5px!important;line-height:1.07!important}
+.book:not(.is-spread) .page.art>img{max-height:min(65dvh,650px)}
+.book.is-spread .page.art{justify-content:flex-start!important;padding-top:28px!important}
+@media(max-width:760px){.book:not(.is-spread) .page.art{padding-top:27px!important;gap:11px!important}.book:not(.is-spread) .page.art>img{max-height:58dvh}}
+@media(orientation:landscape) and (max-height:520px){.book.is-spread .page.art{padding-top:10px!important;gap:5px!important}.book:not(.is-spread) .page.art{padding-top:12px!important;gap:7px!important}}
+
+/* Final family photo album: complete original images held by classic photo corners. */
+.book .page.album{background:radial-gradient(ellipse at 48% 25%,#fff5dc,#e4cb9f)!important;color:#3e2d21;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:27px clamp(23px,4vw,48px) 48px;gap:12px;min-height:min(76dvh,780px);text-align:center;overflow:auto}
+.book .page.album::after{border:1px solid #a68a62!important;inset:10px}
+.book .page.album>.chapter{font-size:11px;color:#8f3828;line-height:1.15;letter-spacing:.13em}
+.book .page.album>h1{font-size:clamp(29px,4vw,44px);line-height:1.05;margin:0 10px 6px}
+.album-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;width:100%;gap:20px;max-width:850px}
+.album-print{position:relative;display:flex;align-items:center;justify-content:center;margin:0;min-width:0;background:#fff9e9;border:1px solid #bd9e75;padding:7px;box-shadow:0 4px 12px #50382233}
+.album-print img{display:block;width:100%;height:auto;max-height:55dvh;object-fit:contain;aspect-ratio:auto}
+.album-print::before,.album-print::after{content:'';position:absolute;z-index:2;width:0;height:0;pointer-events:none}
+.album-print::before{top:-1px;left:-1px;border-top:26px solid #987340;border-right:26px solid transparent}
+.album-print::after{bottom:-1px;right:-1px;border-bottom:26px solid #987340;border-left:26px solid transparent}
+.book .page.album>.album-caption{font-family:'VintageText1963',Georgia,serif;font-size:clamp(15px,2vw,19px);color:#674832;line-height:1.55;margin:5px 0 0}
+.book.is-spread .page.album{padding:20px 24px 37px;gap:9px;min-height:0;justify-content:flex-start}
+.book.is-spread .page.album>h1{font-size:clamp(24px,3vw,35px)}
+.book.is-spread .album-grid{grid-template-columns:1fr;gap:12px;max-width:100%;width:100%;justify-items:center}
+.book.is-spread .album-print{width:auto;max-width:100%;padding:5px}
+.book.is-spread .album-print img{max-height:27dvh;width:auto;max-width:100%}
+.book .page.album .page-folio{bottom:15px;right:26px}
+@media(max-width:760px){.book:not(.is-spread) .page.album{padding:25px 22px 43px;min-height:max(440px,calc(100dvh - 140px));justify-content:flex-start}.book:not(.is-spread) .album-grid{grid-template-columns:1fr;gap:14px}.book:not(.is-spread) .album-print img{max-height:50dvh;width:100%;object-fit:contain}.book .page.album>.album-caption{font-size:16px}}
+@media(orientation:landscape) and (max-height:520px){.book.is-spread .page.album{padding:11px 16px 27px;gap:4px}.book.is-spread .page.album>h1{font-size:22px}.book.is-spread .album-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.book.is-spread .album-print img{max-height:38dvh;width:auto;max-width:100%}.book.is-spread .page.album>.album-caption{font-size:13px}}
+</style><!--
+Font licenses:
+Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2020 The Merriweather Project Authors (https://github.com/EbenSorkin/Merriweather4) with Reserved Font Name "Merriweather".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+--></head><body><header><strong>Наташа · 1963</strong><select id="jump" aria-label="Перейти к главе"><option value="0">Обложка</option><option value="1">Посвящение</option><option value="2">I. В ожидании чуда</option><option value="6">II. Волшебный рисунок</option><option value="10">III. Путешествие в снежный сад</option><option value="14">IV. Самое заветное желание</option><option value="18">V. Чудо сквозь годы</option><option value="21">Фотографии тогда и сейчас</option><option value="23">Семейный фотоальбом</option><option value="27">Финал</option></select><button id="sound" type="button" aria-pressed="false">♫ Включить звук</button><button id="layout" type="button" aria-pressed="false" title="Изменить вид книги">▯ Одна страница</button></header><main class="reader"><div class="retro-topper retro-real" aria-hidden="true"><span class="paper-link" style="--c:#b44737"></span><span class="paper-link" style="--c:#e0ab53"></span><span class="paper-link" style="--c:#467250"></span><span class="paper-link" style="--c:#f1dcad"></span><span class="paper-link" style="--c:#b44737"></span><span class="paper-link" style="--c:#e0ab53"></span><span class="paper-link" style="--c:#467250"></span><span class="paper-link" style="--c:#f1dcad"></span><span class="paper-link" style="--c:#b44737"></span><span class="paper-link" style="--c:#e0ab53"></span><span class="paper-link" style="--c:#467250"></span><span class="paper-link" style="--c:#f1dcad"></span><span class="paper-link" style="--c:#b44737"></span><span class="paper-link" style="--c:#e0ab53"></span><span class="paper-link" style="--c:#467250"></span><span class="paper-link" style="--c:#f1dcad"></span><span class="paper-link" style="--c:#b44737"></span><span class="paper-link" style="--c:#e0ab53"></span><span class="paper-link" style="--c:#467250"></span><span class="paper-link" style="--c:#f1dcad"></span><span class="paper-link" style="--c:#b44737"></span><span class="paper-link" style="--c:#e0ab53"></span><span class="paper-link" style="--c:#467250"></span><span class="paper-link" style="--c:#f1dcad"></span><span class="paper-link" style="--c:#b44737"></span><span class="paper-link" style="--c:#e0ab53"></span><span class="paper-link" style="--c:#467250"></span><span class="paper-link" style="--c:#f1dcad"></span><span class="paper-link" style="--c:#b44737"></span><span class="paper-link" style="--c:#e0ab53"></span><span class="paper-link" style="--c:#467250"></span></div><section id="page" class="book" aria-live="polite" aria-label="Страницы книги"></section><div class="toolbar"><button id="prev" type="button" aria-label="Предыдущая страница">← Назад</button><span class="progress" id="counter"></span><button class="next" id="next" type="button" aria-label="Следующая страница">Далее →</button></div><div class="progressbar"><div id="bar"></div></div><p class="hint">Листайте кнопками, клавишами ← → или свайпом. Звуковое сопровождение включается по желанию.</p></main><script>
+const pages=[{"kind": "cover", "art": 0, "title": "Мамочка, когда ты была маленькой"}, {"kind": "dedication", "act": "Любимой маме", "title": "Мамочка, это для тебя", "body": "Когда-то и ты была маленькой девочкой. Играла в куклы, рисовала, верила в чудеса и с нетерпением ждала Нового года.\n\nМы хотим подарить тебе частичку того беззаботного времени, когда весь мир был впереди. Пусть эта сказка согреет сердце и напомнит, как сильно мы тебя любим."}, {"kind": "art", "act": "Глава I", "title": "В ожидании чуда", "body": "Далёкий декабрь 1963 года. Маленькая Наташа ждёт самый волшебный праздник.", "art": 1}, {"kind": "text", "act": "Глава I", "title": "Зима за окошком", "body": "На дворе стояла зима. Снежинки медленно опускались на крыши домов, за окном становилось темно, и в комнате зажигали свет.\n\nПятилетняя Наташа с нетерпением ждала Новый год. Она любила этот особенный вечер, когда даже самый обыкновенный день вдруг становился сказочным."}, {"kind": "text", "act": "Глава I", "title": "Любимые куклы", "body": "Наташа рассадила кукол на стульчике у небольшого деревянного столика и принялась рисовать для них новогодние открытки.\n\nНа одной появилась ёлочка, на другой — домик, над которым кружились снежинки. Девочка хотела, чтобы у каждой куклы был свой маленький праздник."}, {"kind": "text", "act": "Глава I", "title": "Подружка-неваляшка", "body": "Рядом с куклами стояла любимая неваляшка. Наташа легонько толкнула её, и игрушка закачалась, весело звеня, а потом снова выпрямилась.\n\n— И у тебя будет праздник! — пообещала Наташа. — Самый настоящий!"}, {"kind": "art", "act": "Глава II", "title": "Волшебный рисунок", "body": "Однажды золотая звезда на рисунке вдруг засияла.", "art": 2}, {"kind": "text", "act": "Глава II", "title": "Звёздочка на бумаге", "body": "Под вечер Наташа достала карандаши. Сначала нарисовала зелёную ёлку, потом веточки, а на самой верхушке — большую звезду.\n\nОна так увлеклась, что не заметила, как золотистый свет стал разливаться по листу бумаги. Звезда словно ожила."}, {"kind": "text", "act": "Глава II", "title": "Тихий звон", "body": "Неваляшка тихонько звякнула и качнулась.\n\n— Наташа, — будто бы прошептала игрушка, — сегодня всё, что ты нарисуешь с добрым сердцем, может стать настоящим.\n\nДевочка наклонилась поближе. На рисунке появилась заснеженная тропинка."}, {"kind": "text", "act": "Глава II", "title": "Куда ведёт тропинка?", "body": "За нарисованной ёлкой виднелись крошечные следы, уходящие вдаль. Наташа взяла неваляшку и любимый карандаш.\n\n— Пойдём посмотрим, куда они ведут, — прошептала она. И будто бы сама шагнула в свой рисунок."}, {"kind": "art", "act": "Глава III", "title": "Путешествие в снежный сад", "body": "В чудесном зимнем саду оживают Наташины рисунки.", "art": 3}, {"kind": "text", "act": "Глава III", "title": "Снежные ёлочки", "body": "Вокруг стояли пушистые ели, укутанные белыми шапками. Но ни на одной веточке не было новогодней игрушки.\n\n— Как же они будут встречать праздник? — удивилась Наташа. Неваляшка качнулась, словно приглашая её придумать что-нибудь красивое."}, {"kind": "text", "act": "Глава III", "title": "Карандаш творит чудеса", "body": "Наташа нарисовала первый круглый шар. Он тут же засиял и оказался на ветке. За ним появились стеклянные сосульки, золотые шишки и маленькие флажки.\n\nДевочка рисовала, а её неваляшка весело звенела. Снежный сад постепенно наполнялся светом."}, {"kind": "text", "act": "Глава III", "title": "Подарок зимнему саду", "body": "На самой маленькой ёлочке Наташа оставила бумажную звёздочку. Ей показалось, что веточки слегка шевельнулись, словно ёлка благодарила девочку.\n\n— С Новым годом! — сказала Наташа. И дорожка домой снова засияла перед ней."}, {"kind": "art", "act": "Глава IV", "title": "Самое заветное желание", "body": "Дома Наташа загадывает желание у нарядной ёлки.", "art": 4}, {"kind": "text", "act": "Глава IV", "title": "Снова дома", "body": "Когда Наташа вернулась, рисунок уже лежал на столе. На ёлке тихо мерцали стеклянные игрушки, а в комнате было уютно и тепло.\n\nДевочка положила свой рисунок под ёлку, рядом с любимыми куклами, и посадила туда неваляшку."}, {"kind": "text", "act": "Глава IV", "title": "Когда пробили часы", "body": "Часы пробили полночь. Наташа прикрыла глаза и загадала желание: пусть её близкие всегда будут рядом, а в доме никогда не исчезнет тепло новогоднего праздника.\n\nНеваляшка тихонько звякнула, словно это желание услышала сама сказка."}, {"kind": "text", "act": "Глава IV", "title": "Чудо, которое можно беречь", "body": "В ту ночь Наташа поняла, что волшебство живёт не только в подарках. Оно прячется в любимых игрушках, рисунках, в тёплых руках близких и в радости, которой хочется делиться.\n\nТак закончилось маленькое новогоднее приключение. Но его тепло осталось навсегда."}, {"kind": "dedication", "act": "Глава V", "title": "Чудо сквозь годы", "body": "Прошло много зим. Маленькая Наташа выросла, стала мамой, а потом бабушкой. Теперь уже её внуки с нетерпением ждут Нового года.\n\nНо где-то глубоко в её сердце по-прежнему живёт та самая девочка с белым бантом и любимой неваляшкой."}, {"kind": "text", "act": "Глава V", "title": "Самое ценное", "body": "На старых фотографиях время будто остановилось. А на новых мы видим, сколько счастья выросло из того маленького детства.\n\nМамочка, твоё тепло, твоя улыбка и твоя любовь остаются с нами. И пусть рядом всегда будут люди, которым ты дорога."}, {"kind": "photo", "act": "Из семейного альбома", "title": "Новогоднее счастье", "body": "Сегодня — рядом с теми, кого любишь.", "art": 7}, {"kind": "photo", "act": "Из семейного альбома", "title": "Когда ты была маленькой…", "body": "Настоящая фотография Наташи с любимой неваляшкой.", "art": 5}, {"kind": "photo", "act": "Из семейного альбома", "title": "…и сегодня", "body": "Мама и бабушка, окружённая близкими. Самое дорогое чудо — семья.", "art": 6}, {"kind": "album", "act": "Семейный фотоальбом", "title": "Новый год дома", "body": "Когда рядом те, кого любишь.", "photos": [8, 9]}, {"kind": "album", "act": "Семейный фотоальбом", "title": "Вместе у ёлки", "body": "Семейные праздники, которые остаются в памяти.", "photos": [11, 12]}, {"kind": "album", "act": "Семейный фотоальбом", "title": "Счастливые мгновения", "body": "Тепло и улыбки самых дорогих людей.", "photos": [13, 14]}, {"kind": "album", "act": "Семейный фотоальбом", "title": "Наши родные", "body": "За этими снимками — целая жизнь любви.", "photos": [10, 15]}, {"kind": "end", "act": "С любовью от семьи", "title": "С Новым 2027 годом, мамочка!", "body": "Пусть в твоём сердце всегда живёт та маленькая девочка, которая верила в чудеса. Желаем крепкого здоровья, душевного тепла и долгих счастливых лет рядом с нами.\n\nМы тебя очень любим!"}], imgs=["assets/7d25df457cf225cdb8dd.webp", "assets/a453c83a704d0fa532ca.webp", "assets/e3e1896ced9364b742c2.webp", "assets/22f46ce53332c7cbe455.webp", "assets/88163a1268e3be8c9b45.webp", "assets/da3e21c9e73f4b636dd4.jpg", "assets/d844212047045b404e95.jpg", "assets/969955ecb7597c687f97.jpg", "assets/49d75f157962ac2f5f76.webp", "assets/9e8096eb0fa671c0c9e7.webp", "assets/c09f5c6333f53e0dc4af.webp", "assets/c7c7602e8859dfaeea25.webp", "assets/28f2656eae77b2668dcf.webp", "assets/d5f39b74292022976c36.webp", "assets/808652ea10fd41027904.webp", "assets/75f87c838d5a2693b8b6.webp"], tracks=["assets/b76787036810d588beb6.mp3"],spotImgs=["assets/8f2cb1d20b7e2799b52d.webp", "assets/6161b3e5529e711b6e9f.webp", "assets/f0e8695b35bae70c57dc.webp", "assets/8b85ec1a245bd3f901a6.webp", "assets/ff1aba75b9a3c06f8106.webp", "assets/b2cf1e318e066173afdc.webp"];
+const LAST=pages.length-1, TOTAL=pages.length;
+let n=0,mode='auto',trackId=-1,enabled=false,flipTimer=null;
+const player=new Audio();player.loop=true;player.volume=.6;player.preload='none';
+const sound=document.getElementById('sound'),layout=document.getElementById('layout'),box=document.getElementById('page'),prev=document.getElementById('prev'),next=document.getElementById('next'),jump=document.getElementById('jump');
+const mq=window.matchMedia('(min-width: 640px) and (orientation: landscape)');
+function spread(){return mq.matches&&mode!=='single'}
+function align(i){i=Math.max(0,Math.min(LAST,i));if(!spread()||i===0||i===LAST)return i;return i%2===0?i-1:i}
+function displayIndices(){return spread()&&n>0&&n<LAST?[n,n+1]:[n]}
+function setAudioButton(){const narrow=window.matchMedia('(max-width: 760px), (orientation: landscape) and (max-height: 520px)').matches;sound.textContent=enabled?(narrow?'♫ Звук вкл.':'♫ Выключить звук'):(narrow?'♫ Звук':'♫ Включить звук');sound.setAttribute('aria-label',enabled?'Выключить звук':'Включить звук');sound.setAttribute('aria-pressed',enabled?'true':'false')}
+function playForPage(){if(!enabled||document.hidden)return;let wanted=0;if(wanted!==trackId){player.pause();player.src=tracks[wanted];trackId=wanted;player.currentTime=0}let p=player.play();if(p&&p.catch)p.catch(()=>{enabled=false;setAudioButton()})}
+sound.onclick=()=>{enabled=!enabled;setAudioButton();if(enabled)playForPage();else player.pause()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)player.pause();else playForPage()});window.addEventListener('pagehide',()=>player.pause());
+function make(tag,content,cls){const node=document.createElement(tag);node.textContent=content||'';if(cls)node.className=cls;return node}
+function pageFor(i){const p=pages[i],node=make('article','','page '+p.kind);node.setAttribute('aria-label','Страница '+(i+1));
+if(p.kind==='cover'){const im=new Image();im.src=imgs[p.art];im.alt=p.title;const panel=make('div','','cover-art');panel.append(im);node.append(panel)}
+else if(p.kind==='album'){node.append(make('div',p.act,'chapter'),make('h1',p.title));const grid=make('div','','album-grid');p.photos.forEach((a,j)=>{const frame=make('figure','','album-print');const im=new Image();im.src=imgs[a];im.alt='Семейное фото '+(j+1);frame.append(im);grid.append(frame)});node.append(grid,make('p',p.body,'album-caption'),make('span',String(i+1),'page-folio'))}
+else if((p.kind==='art'||p.kind==='photo')){if(p.kind==='art')node.style.setProperty('--illustration','url('+imgs[p.art]+')');node.append(make('div',p.act,'chapter'),make('h1',p.title));let im=new Image();im.src=imgs[p.art];im.alt=p.title;node.append(im,make('p',p.body))}
+else{const t=make('div','','textinner');if(p.kind==='text'||p.kind==='dedication'){const spotMap={1:2,3:0,4:4,5:4,7:1,8:5,9:3,11:0,12:3,13:5,15:1,16:2,17:4,18:2,19:5};const vignette=new Image();vignette.src=spotImgs[spotMap[i]??(i%spotImgs.length)];vignette.alt='Ёлочные игрушки 1960-х годов';vignette.className='spot-art';t.append(vignette)}t.append(make('div',p.act||'✦','chapter'),make('h1',p.title));p.body.split('\n\n').forEach(x=>t.append(make('p',x)));if(p.kind==='end'){const b=make('button','✦','magic');b.setAttribute('aria-label','Зажечь звезду');b.setAttribute('aria-expanded','false');const w=make('p','Пусть твой дом всегда будет полон любви!','wish');b.onclick=()=>{node.classList.toggle('revealed');b.setAttribute('aria-expanded',node.classList.contains('revealed'))};t.append(b,w)}node.append(t)}if(p.kind==='text'||p.kind==='dedication'||p.kind==='art')node.append(make('span',String(i+1),'page-folio'));return node}
+function render(direction=0){let idx=displayIndices(),old=null,wasSpread=box.classList.contains('is-spread');if(flipTimer){clearTimeout(flipTimer);flipTimer=null}
+if(direction&&box.children.length&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){let children=[...box.children].filter(x=>!x.classList.contains('sheet-flip'));const from=direction>0?children.at(-1):children[0];if(from){old=from.cloneNode(true);old.classList.add('sheet-flip');if(direction<0)old.classList.add('back');if(!wasSpread||idx.length===1)old.classList.add('single');old.setAttribute('aria-hidden','true');old.inert=true}}
+box.replaceChildren();box.className='book'+(idx.length===2?' is-spread':'');idx.forEach(i=>box.append(pageFor(i)));if(old){box.append(old);flipTimer=setTimeout(()=>{old.remove();flipTimer=null},650)}
+prev.disabled=n===0;next.disabled=n===LAST;const first=idx[0]+1,last=idx.at(-1)+1;document.getElementById('counter').textContent=(idx.length===2?first+'–'+last:first)+' / '+TOTAL;document.getElementById('bar').style.width=(last/TOTAL*100)+'%';
+const opts=[...jump.options].map(x=>Number(x.value));jump.value=opts.filter(x=>x<=idx.at(-1)).pop();
+layout.hidden=!mq.matches;layout.textContent=spread()?'▯ Одна страница':'▯▯ Разворот';layout.setAttribute('aria-pressed',spread()?'false':'true');document.title='Мамочка, когда ты была маленькой · '+first+(idx.length===2?'–'+last:'')+' / '+TOTAL;playForPage()}
+function go(i,dir=0){const t=align(i);if(t===n&&dir)return;n=t;render(dir);window.scrollTo({top:0,behavior:'instant'})}
+function step(dir){if(!spread()){go(n+dir,dir);return}if(dir>0)go(n===0?1:n>=LAST-2?LAST:n+2,1);else go(n===LAST?LAST-2:n<=1?0:n-2,-1)}
+prev.onclick=()=>step(-1);next.onclick=()=>step(1);jump.onchange=()=>go(+jump.value,+jump.value>=n?1:-1);layout.onclick=()=>{mode=spread()?'single':'auto';n=align(n);render()};
+const resized=()=>{n=align(n);render();setAudioButton()};if(mq.addEventListener)mq.addEventListener('change',resized);else mq.addListener(resized);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT'||e.target.tagName==='BUTTON')return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+let x,y;box.addEventListener('touchstart',e=>{x=e.changedTouches[0].clientX;y=e.changedTouches[0].clientY},{passive:true});box.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>65&&Math.abs(dx)>Math.abs(dy)*1.5)step(dx<0?1:-1)},{passive:true});render();setAudioButton();
+</script></body></html>
